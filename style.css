@@ -1,0 +1,252 @@
+/* Reset basic spacing */
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+}
+
+body { 
+    background-color: #f8fbf9; 
+    color: #333; 
+}
+
+/* Navbar Styling */
+.navbar { 
+    display: flex; 
+    justify-content: space-between; 
+    padding: 20px 80px; 
+    background: #ffffff; 
+    align-items: center; 
+}
+
+.logo { 
+    font-size: 24px; 
+    font-weight: bold; 
+    color: #2d6a4f; 
+}
+
+.nav-links { 
+    list-style: none; 
+    display: flex; 
+    gap: 30px; 
+}
+
+.nav-links a { 
+    text-decoration: none; 
+    color: #555; 
+    font-weight: 600; 
+}
+
+.nav-links a.active { 
+    color: #52b788; 
+}
+
+/* Hero Section Styling */
+.hero { 
+    display: flex; 
+    padding: 60px 80px; 
+    align-items: center; 
+    justify-content: space-between; 
+    background: linear-gradient(to right, #f8fbf9, #eef7f4); 
+}
+
+.hero-text { 
+    max-width: 45%; 
+}
+
+.hero-text h1 { 
+    font-size: 54px; 
+    color: #1b4332; 
+    margin-bottom: 20px; 
+    line-height: 1.2;
+}
+
+.hero-text p { 
+    font-size: 16px; 
+    margin-bottom: 30px; 
+    line-height: 1.6; 
+    color: #666;
+}
+
+.btn-primary { 
+    background-color: #52b788; 
+    color: white; 
+    border: none; 
+    padding: 15px 35px; 
+    font-size: 16px; 
+    font-weight: bold;
+    cursor: pointer; 
+    border-radius: 8px; 
+}
+
+.stats { 
+    display: flex; 
+    gap: 40px; 
+    margin-top: 50px; 
+}
+
+.stats strong {
+    font-size: 24px;
+    color: #1b4332;
+}
+
+/* Product Section Styling */
+.products { 
+    padding: 50px 80px; 
+}
+
+.products h2 {
+    color: #1b4332;
+    margin-bottom: 20px;
+}
+
+.product-grid { 
+    display: flex; 
+    gap: 25px; 
+}
+
+.card { 
+    background: white; 
+    padding: 20px; 
+    border-radius: 12px; 
+    text-align: left; 
+    width: 250px; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03); 
+}
+
+.card img { 
+    width: 100%; 
+    border-radius: 8px; 
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 18px;
+    color: #2d6a4f;
+    margin-bottom: 5px;
+}
+
+.btn-outline { 
+    background: transparent; 
+    border: 2px solid #52b788; 
+    color: #52b788; 
+    padding: 10px; 
+    margin-top: 15px; 
+    cursor: pointer; 
+    border-radius: 6px; 
+    width: 100%;
+    font-weight: bold;
+}
+
+/* --- Landscaping Teaser on Homepage --- */
+.landscape-teaser {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #1b4332; /* Deep brand green */
+    padding: 60px 80px;
+    margin-top: 50px;
+}
+
+.teaser-content {
+    max-width: 45%;
+}
+
+.teaser-content h2 {
+    font-size: 40px;
+    color: white;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.teaser-content p {
+    font-size: 18px;
+    color: #eef7f4;
+    line-height: 1.6;
+}
+
+.teaser-images {
+    display: flex;
+    gap: 20px;
+    width: 50%;
+}
+
+.teaser-images img {
+    width: 50%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    transition: transform 0.3s ease;
+}
+
+.teaser-images img:hover {
+    transform: translateY(-10px); /* A cool floating effect when you hover over the images! */
+}
+
+/* --- Universal Back Button --- */
+.btn-back {
+    background: none;
+    border: none;
+    color: #52b788;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 15px 20px 0px 20px; /* Padding to space it out nicely */
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: 0.3s ease;
+}
+
+.btn-back:hover {
+    color: #1b4332;
+    text-decoration: underline;
+}
+
+/* --- AI Teaser on Homepage --- */
+.ai-teaser {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #f8fbf9;
+    padding: 60px 80px;
+    margin-top: 30px;
+    border-top: 2px solid #eef7f4;
+}
+
+.ai-teaser-content {
+    max-width: 50%;
+}
+
+.ai-teaser-content h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.ai-teaser-content p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.6;
+}
+
+.ai-teaser-image {
+    width: 40%;
+    text-align: center;
+}
+
+.ai-teaser-image img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 12px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    border: 8px solid white;
+    transform: rotate(-2deg); /* Gives the photo a cool, playful tilt! */
+    transition: transform 0.3s ease;
+}
+
+.ai-teaser-image img:hover {
+    transform: rotate(0deg) scale(1.02);
+}
